@@ -3,7 +3,7 @@ const CV_HINT =
 
 function foldTr(s) {
   return String(s || "")
-    .toLowerCase()
+    .toLocaleLowerCase("tr-TR")
     .replace(/ı/g, "i")
     .replace(/ğ/g, "g")
     .replace(/ü/g, "u")
